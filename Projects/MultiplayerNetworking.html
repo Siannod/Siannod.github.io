@@ -3,50 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <link rel="stylesheet" href="../CSS/style.css">
-    <title>[PROJECT NAME]</title>
+    <script src="../Javascript/foundation.js"></script>
+
+    <title>Asteroid Hunters</title>
 </head>
 <body>
 <!--TOP NAV MENU-->
-<div class="topnav">
-    <a href="../index.html">Home</a>
-    <a href="">About Me</a>
-    <a class="active" href="../index.html#projects">Projects</a>
-    <a href="">Education</a>
-    <a href="https://github.com/Siannod" class = "split"><img src="../images/github.svg" alt ="github logo" width = "39" height = "39"/></a>
-    <a href="https://www.linkedin.com/in/williamtrewhitt/" class = "split"><img src="../images/LinkedIn_icon.png" alt ="LinkedIn Logo" width = "39" height = "39"/></a>
-</div>
+<div id="topnav"></div>
 
 <!--TITLE-->
 <div class="title-card">
-    <img src="" alt="">
+    <img src="images/MuliplayerNetworking/AsteroidHuntersLogo.png" alt="">
 </div>
 
 <div class="title-links">
-    <a href="https://github.com/Siannod/[INSERT REPO HERE]"><img src="../images/github.svg" alt ="github logo" width = "39" height = "39"/></a>
+    <a href="https://github.com/Siannod/https://github.com/Siannod/MultiplayerNetworking"><img src="../images/github.svg" alt ="github logo" width = "39" height = "39"/></a>
 </div>
 
 <!--OVERVIEW-->
 <div class="game-description">
     <p>
-
+    C# | .NET<br><br>
+        A realtime multiplayer game developed using C# and .NET, focusing on creating a good networking<br>
+        framework. Utilising threads to allow for multiple games to run in parallel using the simple <br>
+        lobby system.
     </p>
     <ul>
-
+        <li>Lobby System</li>
+        <li>Synchronisation</li>
+        <li>Packet serialisation</li>
     </ul>
 </div>
 
 <!--DETAILED BREAKDOWNS-->
 
-<button class="project-overview-collapsible">[FEATURE NAME]</button>
+<button class="project-overview-collapsible">Synchronisation</button>
 <div class="project-overview-content">
     <div class="game-description-content">
-        <img src="images/DungeonDelver/dungeonDelverIcon.png" alt="Image of map"/>
+        <img src="images/MuliplayerNetworking/tcpcode.png" alt="Image of map"/>
         <p>
-
+            I used a mix of TCP and UDP to allow for proper synchronisation; for information that is sent repeatedly <br>
+            such as location data, I used UDP to save time, where lost data will quickly be replaced. For other scenarios <br>
+            where it was imperative data be received, such as target location or confirming login, I used TCP.<br> <br>
+            This combination of protocols allowed me to maximise the speed of the game, meaning I had very little lag or <br>
+            discrepancies between clients.
         </p>
     </div>
 </div>
 <div class="padding-small"></div>
+<button class="project-overview-collapsible">Lobby System</button>
+<div class="project-overview-content">
+    <div class="game-description-content">
+        <img src="images/MuliplayerNetworking/lobby%20demo.gif" alt="Image of map"/>
+        <p>
+            I implemented a simple lobby system, this allows players to wait for another player to try join a game. <br>
+            From here both player are now entered into a game where they can play against each other. Once the game is <br>
+            finished they can return to the home screen and start a new game. <br> <br>
+            Implementing this meant more than one game could be run at any given time, the core server controls the data <br>
+            transfer between the clients meaning only the clients opponent should receive the relevant data.
+        </p>
+    </div>
+</div>
 
 
 
